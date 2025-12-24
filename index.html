@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página con Lógica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="contenedor-bienvenida">
+        <h1 id="mensaje-bienvenida">¡Bienvenido a mi web!</h1>
+        <p>Por favor, identifícate abajo.</p>
+    </div>
+
+    <form id="formulario-contacto">
+        <h2>Contacto</h2>
+        
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit" id="btn-enviar">Enviar Datos</button>
+    </form>
+
+    <script src="logica.js"></script>
+</body>
+</html>
